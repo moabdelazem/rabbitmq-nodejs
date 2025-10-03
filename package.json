@@ -1,0 +1,25 @@
+{
+  "name": "rabbitmq-nodejs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start:server": "node src/server.js",
+    "start:worker": "node ./worker.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moabdelazem/rabbitmq-nodejs.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/moabdelazem/rabbitmq-nodejs/issues"
+  },
+  "homepage": "https://github.com/moabdelazem/rabbitmq-nodejs#readme",
+  "dependencies": {
+    "amqplib": "^0.10.9",
+    "express": "^5.1.0"
+  }
+}
